@@ -1,0 +1,7 @@
+build/
+lilka/.pio/
+analysis/decompiled/
+*.sav
+*.ppm
+.DS_Store
+*.jar
